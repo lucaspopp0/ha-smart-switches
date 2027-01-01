@@ -1,6 +1,8 @@
-# v1.4.10202
- * [`0e99e4dfe`](https://github.com/lucaspopp0/ha-smart-switches/commit/0e99e4dfe) [bot] v1.4.10202
+# v1.4.10203
+ * [`7033c90b2`](https://github.com/lucaspopp0/ha-smart-switches/commit/7033c90b2) [bot] v1.4.10202
 
+
+# v1.4.10202
 
 # v1.4.10201
 
