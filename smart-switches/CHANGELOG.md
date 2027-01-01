@@ -1,6 +1,8 @@
-# v1.4.9952
- * [`e119bad3d`](https://github.com/lucaspopp0/ha-smart-switches/commit/e119bad3d) [bot] v1.4.9952
+# v1.4.9953
+ * [`458f75f48`](https://github.com/lucaspopp0/ha-smart-switches/commit/458f75f48) [bot] v1.4.9952
 
+
+# v1.4.9952
 
 # v1.4.9951
 
