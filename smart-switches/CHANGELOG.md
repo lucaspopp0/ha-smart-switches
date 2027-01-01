@@ -1,6 +1,8 @@
-# v1.4.9944
- * [`dcad118ab`](https://github.com/lucaspopp0/ha-smart-switches/commit/dcad118ab) [bot] v1.4.9944
+# v1.4.9945
+ * [`5a70d9707`](https://github.com/lucaspopp0/ha-smart-switches/commit/5a70d9707) [bot] v1.4.9944
 
+
+# v1.4.9944
 
 # v1.4.9943
 
