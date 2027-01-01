@@ -1,6 +1,8 @@
-# v1.4.10101
- * [`6e728cafe`](https://github.com/lucaspopp0/ha-smart-switches/commit/6e728cafe) [bot] v1.4.10101
+# v1.4.10102
+ * [`eada90182`](https://github.com/lucaspopp0/ha-smart-switches/commit/eada90182) [bot] v1.4.10101
 
+
+# v1.4.10101
 
 # v1.4.10100
 
