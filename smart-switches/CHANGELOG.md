@@ -1,6 +1,8 @@
-# v1.4.9771
- * [`5a5ec54fd`](https://github.com/lucaspopp0/ha-smart-switches/commit/5a5ec54fd) [bot] v1.4.9771
+# v1.4.9772
+ * [`b76e32739`](https://github.com/lucaspopp0/ha-smart-switches/commit/b76e32739) [bot] v1.4.9771
 
+
+# v1.4.9771
  * [`af218dc15`](https://github.com/lucaspopp0/ha-smart-switches/commit/af218dc15) Update module golang.org/x/text to v0.39.0 [SECURITY] (#130)
 
 # v1.4.9770
