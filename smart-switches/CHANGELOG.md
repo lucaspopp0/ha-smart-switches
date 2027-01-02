@@ -1,6 +1,8 @@
 # v1.4.11222
- * [`c9245debe`](https://github.com/lucaspopp0/ha-smart-switches/commit/c9245debe) [bot] v1.4.11221
+ * [`df6abbdc3`](https://github.com/lucaspopp0/ha-smart-switches/commit/df6abbdc3) [bot] v1.4.11222
 
+
+# v1.4.11221
 
 # v1.4.11221
 
